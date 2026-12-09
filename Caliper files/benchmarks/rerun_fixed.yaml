@@ -1,0 +1,117 @@
+test:
+  name: Create transactions
+  workers: 
+    number: 150
+  rounds:
+    - label: Warm up
+      txNumber: 500
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 100
+      #block_size: 50
+      workload:
+        module: workload/exp1/createrec1.js
+    - label: Create1
+      txNumber: 500
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 100
+      #block_size: 50
+      workload:
+        module: workload/exp1/createrec1.js
+    - label: Create2
+      txNumber: 500
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 100
+      #block_size: 50
+      workload:
+        module: workload/exp1/createrec1.js
+    - label: Create3
+      txNumber: 500
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 100
+      #block_size: 50
+      workload:
+        module: workload/exp1/createrec1.js
+    - label: Create4
+      txNumber: 500
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 100
+      #block_size: 50
+      workload:
+        module: workload/exp1/createrec1.js
+    - label: Create5
+      txNumber: 500
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 100
+      #block_size: 50
+      workload:
+        module: workload/exp1/createrec1.js
+    - label: Create6
+      txNumber: 500
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 100
+      #block_size: 50
+      workload:
+        module: workload/exp1/createrec1.js
+    - label: Create7
+      txNumber: 500
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 100
+      #block_size: 50
+      workload:
+        module: workload/exp1/createrec1.js
+    - label: Create8
+      txNumber: 500
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 100
+      #block_size: 50
+      workload:
+        module: workload/exp1/createrec1.js
+    - label: Create9
+      txNumber: 500
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 100
+      #block_size: 50
+      workload:
+        module: workload/exp1/createrec1.js
+    - label: Create10
+      txNumber: 500
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 100
+      #block_size: 50
+      workload:
+        module: workload/exp1/createrec1.js
+monitors:
+  resource:
+  - module: docker
+    options:
+      interval: 5
+      containers:
+      - all
+      charting:
+        bar:
+          metrics: [all]
+
+
+

@@ -1,0 +1,50 @@
+[
+    {
+        "firstName": "Karthi",
+        "lastName": "keyan",
+        "age": "50",
+        "phoneNumber": "+1111111111",
+        "emailId": "pnkgkarthi@gmail.com",
+        "address": "Chennai",
+        "bloodGroup": "AB+",
+        "Fields":"Anesthesiologists",
+        "password": "12345678",
+        "pwdTemp": false
+    },
+    {
+        "firstName": "krishna",
+        "lastName": "varshan",
+        "age": "60",
+        "phoneNumber": "+222222222",
+        "emailId": "krishnaVarshan@gmail.com",
+        "address": "Chennai",
+        "bloodGroup": "O",
+        "Fields":"Endocrinologists",
+        "password": "12345678",
+        "pwdTemp": false
+    },
+    {
+        "firstName": "Adhavan",
+        "lastName": "T",
+        "age": "70",
+        "phoneNumber": "+333333333",
+        "emailId": "adhavan02@gmail.com",
+        "address": "Delhi",
+        "bloodGroup": "O",
+        "Fields":"Family Physicians",
+        "password": "12345678",
+        "pwdTemp": false
+    },
+    {
+        "firstName": "Balaji",
+        "lastName": "MM",
+        "age": "55",
+        "phoneNumber": "+44444444",
+        "emailId": "balajimm@gmail.com",
+        "address": "London",
+        "bloodGroup": "B+",
+        "Fields":"Gastroenterologists",
+        "password": "12345678",
+        "pwdTemp": false
+    }
+]

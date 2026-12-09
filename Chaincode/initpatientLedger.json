@@ -1,0 +1,284 @@
+[
+    {
+        "firstName": "Monica",
+        "lastName": "Latte", 
+        "age": "50",     
+        "phoneNumber": "+4912345678",
+        "emergPhoneNumber": "+4912345678",
+        "address": "Albrechtstrasse 71, 86383 Stadtbergen",
+        "emailId" : "monicaLatte@gmail.com",
+        "bloodGroup": "O+",
+        "allergies": "No",
+        "symptoms": "Cholesterol, Total 250 mg/dl",
+        "diagnosis": "High Cholesterol",
+        "treatment": "Vasolip 10 mg everyday",
+        "followUp": "6 Months",
+        "permissionGranted": [],
+        "vaccineDetails": [],
+        "changedBy": "initLedger",
+        "password": "12345678",
+        "pwdTemp": true,
+        "Medicalvisits":[
+                    {
+                        "Date": "5/5/22",
+                        "Description":"Sore throat,Fever",
+                        "Doctor":"Dr A Thakur",
+                        "Diagnosis":"Throat Infection",
+                        "Testperformed":"Endoscopy",
+                        "Prescription":"abc 1mg ,bcd",
+                        "Testreports":"../images"
+                },
+                {
+                        "Date": "5/5/22",
+                        "Description":"Sore throat,Fever",
+                        "Doctor":"Dr A Thakur",
+                        "Diagnosis":"Throat Infection",
+                        "Testperformed":"Endoscopy",
+                        "Prescription":"abc 1mg ,bcd",
+                        "Testreports":"../images"
+            },    {
+                        "Date": "5/5/22",
+                        "Description":"Sore throat,Fever",
+                        "Doctor":"Dr A Thakur",
+                        "Diagnosis":"Throat Infection",
+                        "Testperformed":"Endoscopy",
+                        "Prescription":"abc 1mg ,bcd",
+                        "Testreports":"../images"
+        }]
+    },
+    {
+        "firstName": "Max",
+        "lastName": "Mustermann",
+        "age": "60",
+        "phoneNumber": "+491764561111",
+        "emergPhoneNumber": "+491764561113",
+        "address": "Mainzer landstrasse 134, 60326 Frankfurt am Main",
+        "emailId" : "maxmustermann@gmail.com",
+        "bloodGroup": "B+",
+        "allergies": "No",
+        "symptoms": "Heart Burn, shortness of breath, Acidity",
+        "diagnosis": "Esophagitis",
+        "treatment": "omeprazole 40 mg for 10 days before food",
+        "followUp": "2 Weeks",
+        "permissionGranted": [],
+        "vaccineDetails": [],
+        "changedBy": "initLedger",
+        "password": "12345678",
+        "pwdTemp": true,
+         "Medicalvisits":[
+                    {
+                        "Date": "5/5/22",
+                        "Description":"Sore throat,Fever",
+                        "Doctor":"Dr A Thakur",
+                        "Diagnosis":"Throat Infection",
+                        "Testperformed":"Endoscopy",
+                        "Prescription":"abc 1mg ,bcd",
+                        "Testreports":"../images"
+                },
+                {
+                        "Date": "5/5/22",
+                        "Description":"Sore throat,Fever",
+                        "Doctor":"Dr A Thakur",
+                        "Diagnosis":"Throat Infection",
+                        "Testperformed":"Endoscopy",
+                        "Prescription":"abc 1mg ,bcd",
+                        "Testreports":"../images"
+            },    {
+                        "Date": "5/5/22",
+                        "Description":"Sore throat,Fever",
+                        "Doctor":"Dr A Thakur",
+                        "Diagnosis":"Throat Infection",
+                        "Testperformed":"Endoscopy",
+                        "Prescription":"abc 1mg ,bcd",
+                        "Testreports":"../images"
+        }]
+    },
+    {
+        "firstName": "Johannes",
+        "lastName": "Schmidt",
+        "age": "63",
+        "phoneNumber": "+491764561111",
+        "emergPhoneNumber": "+491764561113",
+        "address": "Genslerstraße 19, 60326 Berlin",
+        "emailId" : "johannesSchmidt@gmail.com",
+        "bloodGroup": "B+",
+        "allergies": "No",
+        "symptoms": "Dizziness, Nausea, systolic-150, diastolic-110",
+        "diagnosis": "Hypertension",
+        "treatment": "CORBIS 5 mg one per day",
+        "followUp": "2 Weeks",
+        "permissionGranted": [],
+        "vaccineDetails": [],
+        "changedBy": "initLedger",
+        "password": "12345678",
+        "pwdTemp": true,
+         "Medicalvisits":[
+                    {
+                        "Date": "5/5/22",
+                        "Description":"Sore throat,Fever",
+                        "Doctor":"Dr A Thakur",
+                        "Diagnosis":"Throat Infection",
+                        "Testperformed":"Endoscopy",
+                        "Prescription":"abc 1mg ,bcd",
+                        "Testreports":"../images"
+                },
+                {
+                        "Date": "5/5/22",
+                        "Description":"Sore throat,Fever",
+                        "Doctor":"Dr A Thakur",
+                        "Diagnosis":"Throat Infection",
+                        "Testperformed":"Endoscopy",
+                        "Prescription":"abc 1mg ,bcd",
+                        "Testreports":"../images"
+            },    {
+                        "Date": "5/5/22",
+                        "Description":"Sore throat,Fever",
+                        "Doctor":"Dr A Thakur",
+                        "Diagnosis":"Throat Infection",
+                        "Testperformed":"Endoscopy",
+                        "Prescription":"abc 1mg ,bcd",
+                        "Testreports":"../images"
+        }]
+    },
+    {
+        "firstName": "Torben",
+        "lastName": "Klaproth",
+        "age": "75",
+        "phoneNumber": "+491764561111",
+        "emergPhoneNumber": "+491764561113",
+        "address": "Genslerstraße 19, 60326 Berlin",
+        "emailId" : "torbenklaproth@gmail.com",
+        "bloodGroup": "B+",
+        "allergies": "No",
+        "symptoms": "Weight Loss, frequent urination, dizziness",
+        "diagnosis": "Diabetes Mellitus",
+        "treatment": "PRINIVIL TABS 20 MG (LISINOPRIL), HUMULIN INJ 70/30 20 units after breakfast",
+        "followUp": "4 Weeks",
+        "permissionGranted": [],
+        "vaccineDetails": [],
+        "changedBy": "initLedger",
+        "password": "12345678",
+        "pwdTemp": false,
+         "Medicalvisits":[
+                    {
+                        "Date": "5/5/22",
+                        "Description":"Sore throat,Fever",
+                        "Doctor":"Dr A Thakur",
+                        "Diagnosis":"Throat Infection",
+                        "Testperformed":"Endoscopy",
+                        "Prescription":"abc 1mg ,bcd",
+                        "Testreports":"../images"
+                },
+                {
+                        "Date": "5/5/22",
+                        "Description":"Sore throat,Fever",
+                        "Doctor":"Dr A Thakur",
+                        "Diagnosis":"Throat Infection",
+                        "Testperformed":"Endoscopy",
+                        "Prescription":"abc 1mg ,bcd",
+                        "Testreports":"../images"
+            },    {
+                        "Date": "5/5/22",
+                        "Description":"Sore throat,Fever",
+                        "Doctor":"Dr A Thakur",
+                        "Diagnosis":"Throat Infection",
+                        "Testperformed":"Endoscopy",
+                        "Prescription":"abc 1mg ,bcd",
+                        "Testreports":"../images"
+        }]
+    },
+    {
+        "firstName": "Lisa",
+        "lastName": "Eckel",
+        "age": "78",
+        "phoneNumber": "+491764561179",
+        "emergPhoneNumber": "+491764567913",
+        "address": "Genslerstraße 19, 60326 Berlin",
+        "emailId" : "lisaeckel@gmail.com",
+        "bloodGroup": "B+",
+        "allergies": "No",
+        "symptoms": "Pain in the knee joints",
+        "diagnosis": "Osteoarthritis",
+        "treatment": "ULTRADAY 40 mg twice per day",
+        "followUp": "2 Weeks",
+        "permissionGranted":[],
+        "vaccineDetails": [],
+        "changedBy": "initLedger",
+        "password": "12345678",
+        "pwdTemp": false,
+         "Medicalvisits":[
+                    {
+                        "Date": "5/5/22",
+                        "Description":"Sore throat,Fever",
+                        "Doctor":"Dr A Thakur",
+                        "Diagnosis":"Throat Infection",
+                        "Testperformed":"Endoscopy",
+                        "Prescription":"abc 1mg ,bcd",
+                        "Testreports":"../images"
+                },
+                {
+                        "Date": "5/5/22",
+                        "Description":"Sore throat,Fever",
+                        "Doctor":"Dr A Thakur",
+                        "Diagnosis":"Throat Infection",
+                        "Testperformed":"Endoscopy",
+                        "Prescription":"abc 1mg ,bcd",
+                        "Testreports":"../images"
+            },    {
+                        "Date": "5/5/22",
+                        "Description":"Sore throat,Fever",
+                        "Doctor":"Dr A Thakur",
+                        "Diagnosis":"Throat Infection",
+                        "Testperformed":"Endoscopy",
+                        "Prescription":"abc 1mg ,bcd",
+                        "Testreports":"../images"
+        }]
+    },
+    {
+        "firstName": "Harry",
+        "lastName": "Schumann",
+        "age": "72",
+        "phoneNumber": "+491764561156",
+        "emergPhoneNumber": "+491764589113",
+        "address": "Pappelallee 8, 98631 Behrungen",
+        "emailId" : "harryschumann@gmail.com",
+        "bloodGroup": "AB+",
+        "allergies": "No",
+        "symptoms": "Pain in the shoulder and difficulty in shoulder movement ",
+        "diagnosis": "Periarthritis",
+        "treatment": "Hydrocortisone 20 ml injection",
+        "followUp": "4 Weeks",
+        "permissionGranted": [],
+        "vaccineDetails": [],
+        "changedBy": "initLedger",
+        "password": "12345678",
+        "pwdTemp": false,
+         "Medicalvisits":[
+                    {
+                        "Date": "5/5/22",
+                        "Description":"Sore throat,Fever",
+                        "Doctor":"Dr A Thakur",
+                        "Diagnosis":"Throat Infection",
+                        "Testperformed":"Endoscopy",
+                        "Prescription":"abc 1mg ,bcd",
+                        "Testreports":"../images"
+                },
+                {
+                        "Date": "5/5/22",
+                        "Description":"Sore throat,Fever",
+                        "Doctor":"Dr A Thakur",
+                        "Diagnosis":"Throat Infection",
+                        "Testperformed":"Endoscopy",
+                        "Prescription":"abc 1mg ,bcd",
+                        "Testreports":"../images"
+            },    {
+                        "Date": "5/5/22",
+                        "Description":"Sore throat,Fever",
+                        "Doctor":"Dr A Thakur",
+                        "Diagnosis":"Throat Infection",
+                        "Testperformed":"Endoscopy",
+                        "Prescription":"abc 1mg ,bcd",
+                        "Testreports":"../images"
+        }]
+    }
+]

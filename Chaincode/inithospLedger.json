@@ -1,0 +1,38 @@
+[
+    {
+        "Name": "Apollo",
+        "phoneNumber": "+4912345678",
+        "address": "Albrechtstrasse 71, 86383 Stadtbergen",
+        "emailId" : "monicaLatte@gmail.com",
+        "employeescount": "50",
+        "password": "12345678",
+        "pwdTemp": false
+        },
+        {
+        "Name": "Stanley",
+        "phoneNumber": "+4912345678",
+        "address": "Albrechtstrasse 71, 86383 Stadtbergen",
+        "emailId" : "monicaLatte@gmail.com",
+        "employeescount": "50",
+        "password": "12345678",
+        "pwdTemp": false
+        },
+        {
+        "Name": "xyz",
+        "phoneNumber": "+4912345678",
+        "address": "Albrechtstrasse 71, 86383 Stadtbergen",
+        "emailId" : "monicaLatte@gmail.com",
+        "employeescount": "50",
+        "password": "12345678",
+        "pwdTemp": false
+        },
+        {
+        "Name": "abc",
+        "phoneNumber": "+4912345678",
+        "address": "Albrechtstrasse 71, 86383 Stadtbergen",
+        "emailId" : "monicaLatte@gmail.com",
+        "employeescount": "50",
+        "password": "12345678",
+        "pwdTemp": false
+        }
+]
